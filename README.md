@@ -147,18 +147,16 @@ This is an **unofficial** implementation. The original work is by Disney Researc
 }
 ```
 
-## 謝辞 / Acknowledgments
-
-本実装のコードは Anthropic の Claude を用いて作成しました。
-This implementation was developed with the assistance of Anthropic's Claude.
-
 ## ライセンス / License
 
 本リポジトリのコードは MIT License で公開しています([LICENSE](LICENSE) を参照)。論文の手法・図・本文の著作権は原著者および ACM に帰属します。
 
 The code in this repository is released under the MIT License (see [LICENSE](LICENSE)). The method, figures, and text of the original paper remain the property of the original authors and ACM.
 
-## 開発について
+## 生成AIの利用について / Use of Generative AI
 
-本ソフトウェアは、Anthropic社のAI「Claude」を使用して開発しました。
-設計方針の決定と内容の確認は n-nagaya が行っています。
+本実装のコードは、Anthropic の生成AI「Claude」を用いて作成しました。
+設計方針の決定と内容の確認は n-nagaya が行い、公開内容の責任は n-nagaya が負います。
+
+The code in this repository was written using Claude, a generative AI by Anthropic.
+Design decisions and review were carried out by n-nagaya, who takes full responsibility for the published content.
